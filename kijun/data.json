@@ -3058,60 +3058,20 @@
   "id": "etc-jbet-account",
   "cat": "etc",
   "status": "info",
-  "symptom": "학교 와이파이 계정 (jbe-T · Jbedu_wifi_t)",
+  "symptom": "학교 와이파이 계정 (jbe-T · BEDU_WiFi-T,)",
   "device": "학교 와이파이 jbe-T · Jbedu_wifi_t · 윈도우 PC·노트북 · 아이패드 · 태블릿",
   "prep": [],
   "steps": [
    "jbe-T (윈도우 PC·노트북): ‘PC·노트북을 초기화한 뒤 학교 무선망(jbe-T)이 연결 안 될 때 (수동 설정 · CA 인증서 확인 끄기 필수)’ 항목대로 설정한다. 4번에서 CA 인증서 확인을 반드시 끄고, 와이파이 연결 창에 ID `kijun-t`, 비밀번호 `i4zf1ePJa1` 를 넣는다.",
    "jbe-T (아이패드): 설정 → Wi-Fi → jbe-T → ID `kijun-t`, 비밀번호 `i4zf1ePJa1` 를 넣고, 인증서 화면에서 오른쪽 위 [신뢰]를 반드시 누른다.",
-   "jbe-T (안드로이드 태블릿·휴대폰 등): CA 인증서 항목은 ‘사용 안 함’으로 고르고 ID·비밀번호를 넣는다.",
-   "Jbedu_wifi_t: 디지털튜터(내가) 쓰는 와이파이이고, 충전함에도 이 와이파이를 넣어 두었다. 와이파이 목록에서 SSID `Jbedu_wifi_t` 를 고르고 비밀번호 `kijun0714!` 를 넣는다."
-  ],
-  "secrets": [
-   {
-    "label": "jbe-T ID",
-    "value": "kijun-t"
-   },
-   {
-    "label": "jbe-T 비밀번호 (대소문자 구분)",
-    "value": "i4zf1ePJa1"
-   },
-   {
-    "label": "Jbedu_wifi_t 비밀번호 (디지털튜터 사용 · 충전함 와이파이)",
-    "value": "kijun0714!"
-   }
+   "jbe-T (안드로이드 태블릿·휴대폰 등): CA 인증서 항목은 ‘사용 안 함’, ID·비밀번호",
+   "JBEDU_WiFi-T [숨겨진와이파이] : 충전함에서 이용",
+   "[+] SSID `JBEDU_WiFi-T`,  비밀번호 `kijun0714!`"
   ],
   "memo": [
    "jbe-T는 CA 인증서를 ‘사용 안 함’으로 해야 연결된다. 윈도우에서는 ‘인증서를 확인하여 서버의 ID 확인’ 체크를 끄는 것이 같은 설정이다. 이것을 안 하면 연결이 안 된다.",
    "기기에 따라 CA 인증서 항목 이름이 조금 다를 수 있다.",
    "비밀번호는 대소문자와 특수문자(!)를 그대로 넣는다."
-  ],
-  "keywords": [
-   "jbe-t",
-   "jbe",
-   "무선망",
-   "학교 와이파이",
-   "와이파이",
-   "wifi",
-   "wi-fi",
-   "비밀번호",
-   "비번",
-   "암호",
-   "계정",
-   "사용자 이름",
-   "아이디",
-   "kijun-t",
-   "jbedu_wifi_t",
-   "jbedu",
-   "jbedu wifi",
-   "kijun0714",
-   "ca 인증서",
-   "ca인증서",
-   "사용 안 함",
-   "와이파이명",
-   "ssid",
-   "충전함 와이파이",
-   "충전함"
   ],
   "checked": "2026-11-03",
   "table": {
