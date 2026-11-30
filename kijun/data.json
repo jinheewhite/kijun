@@ -3058,7 +3058,7 @@
   "id": "etc-jbet-account",
   "cat": "etc",
   "status": "info",
-  "symptom": "학교 와이파이 계정 (jbe-T · BEDU_WiFi-T,)",
+  "symptom": "학교 와이파이 계정 (jbe-T · JBEDU_WiFi-T,)",
   "device": "학교 와이파이 jbe-T · Jbedu_wifi_t · 윈도우 PC·노트북 · 아이패드 · 태블릿",
   "prep": [],
   "steps": [
