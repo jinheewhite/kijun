@@ -200,7 +200,7 @@
  },
  {
   "id": "etc-jbet-account",
-  "cat": "etc",
+  "cat": "account",
   "status": "info",
   "symptom": "학교 와이파이 계정 (jbe-T · JBEDU_WiFi-T)",
   "device": "학교 와이파이 jbe-T · JBEDU_WiFi-T · 윈도우 PC·노트북 · 아이패드 · 태블릿",
@@ -210,20 +210,6 @@
    "jbe-T (아이패드): 설정 → Wi-Fi → jbe-T → ID `kijun-t`, 비밀번호 `i4zf1ePJa1` 를 넣고, 인증서 화면에서 오른쪽 위 [신뢰]를 반드시 누른다.",
    "jbe-T (안드로이드 등): CA 인증서 ‘사용 안 함’ + ID·비밀번호. 이 옵션이 없는 기기는 아래 JBEDU_WiFi-T를 쓴다.",
    "JBEDU_WiFi-T (숨김, 목록에 안 뜸): `+`로 직접 추가 → 이름 `JBEDU_WiFi-T`(하이픈 `-` 주의) → 비밀번호 `kijun0714!` → 숨겨진 네트워크 `예` → 저장."
-  ],
-  "secrets": [
-   {
-    "label": "jbe-T ID",
-    "value": "kijun-t"
-   },
-   {
-    "label": "jbe-T 비밀번호 (대소문자 구분)",
-    "value": "i4zf1ePJa1"
-   },
-   {
-    "label": "JBEDU_WiFi-T 비밀번호 (디지털튜터 사용 · 충전함 와이파이)",
-    "value": "kijun0714!"
-   }
   ],
   "memo": [
    "CA 인증서 끄기 안 하면 jbe-T 연결 안 된다. 그 옵션이 없는 기기는 JBEDU_WiFi-T를 쓴다.",
