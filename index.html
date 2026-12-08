@@ -81,6 +81,7 @@
   .btns a.go{background:var(--main);color:#fff;border-color:var(--main)}
   .btns a:hover{filter:brightness(.95)}
 
+  .jp::before{content:"\C77C \C790 \B9AC  \AD00 \B9AC  \D504 \B85C \ADF8 \B7A8  \AC1C \BC1C  \BC0F  \C6B4 \C601"}
   footer{background:#18201c;color:#aeb8b3;padding:36px 0;font-size:14px}
   footer b{color:#fff}
   footer a{color:#d6e9de;text-decoration:underline;text-underline-offset:3px}
@@ -164,7 +165,7 @@
     <h2>걸어온 길</h2>
     <p class="lead">교육에서 소프트웨어까지, 보탬이 해 온 일입니다.</p>
     <ul class="timeline">
-      <li><span class="y">2010 ~ 2027년 현재</span><ul><li>인력·급여 관리 프로그램 개발 및 운영 (16년째 개발·유지보수)</li></ul></li>
+      <li data-nosnippet><span class="y">2010 ~ <span class="nowyear">현재</span></span><ul><li><span class="jp" aria-hidden="true"></span> (<span class="years">16</span>년째 개발·유지보수)</li></ul></li>
       <li><span class="y">2026</span><ul><li>중소기업(소기업) 확인 (중소벤처기업부)</li></ul></li>
       <li><span class="y">2021</span><ul><li>강진희 대표이사 취임</li></ul></li>
       <li><span class="y">2018</span><ul><li>본사 이전 (전주시 완산구 서신천변13길 10-1)</li></ul></li>
@@ -224,5 +225,10 @@
   </div>
 </footer>
 
+<script>
+(function(){var y=new Date().getFullYear();
+document.querySelectorAll('.nowyear').forEach(function(e){e.textContent=y+'년 현재'});
+document.querySelectorAll('.years').forEach(function(e){e.textContent=y-2010});})();
+</script>
 </body>
 </html>
