@@ -2,6 +2,7 @@ User-agent: *
 Allow: /$
 Allow: /index.html
 Allow: /images/
+Allow: /sitemap.xml
 Allow: /naver611c4cd43c794f4a24a43c26e350fe4f.html
 Disallow: /
 
