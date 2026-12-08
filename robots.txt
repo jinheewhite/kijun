@@ -1,2 +1,8 @@
 User-agent: *
-Disallow: /kijun/
+Allow: /$
+Allow: /index.html
+Allow: /images/
+Allow: /naver611c4cd43c794f4a24a43c26e350fe4f.html
+Disallow: /
+
+Sitemap: http://botem.com/sitemap.xml
