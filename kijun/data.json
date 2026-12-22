@@ -100,21 +100,17 @@
     "note": "압축을 풀고 setup.bat 두 번 누르기"
    }
   ],
-  "keywords": [
-   "claude",
-   "클로드",
-   "claude code",
-   "상태줄",
-   "statusline",
-   "갱신",
-   "사용량",
-   "대화 저장",
-   "설정",
-   "한글",
-   "한글 답변",
-   "작업기록"
-  ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "attachments": [
+   {
+    "id": "kijun/files/blobs/mxy4gdgyu8hg7c.plain",
+    "name": "claude_setup.zip",
+    "size": 10861,
+    "type": "application/x-zip-compressed",
+    "kind": "file",
+    "enc": "b64"
+   }
+  ]
  },
  {
   "id": "e-mwvgpvkm",
