@@ -91,14 +91,8 @@
   ],
   "memo": [
    "파이썬이 없으면 자동으로 설치됩니다. 안 되면 재부팅 후 다시 실행.",
-   "원래 설정은 지우지 않고 `.claude\\backups` 폴더에 보관. `_클로드대화` 폴더는 남에게 보내지 않는다."
-  ],
-  "links": [
-   {
-    "label": "claude_setup.zip 받기 (상태줄 · 한글 답변 · 대화 저장)",
-    "url": "https://botem.com/kijun/files/claude_setup.zip",
-    "note": "압축을 풀고 setup.bat 두 번 누르기"
-   }
+   "원래 설정은 지우지 않고 `.claude\\backups` 폴더에 보관. `_클로드대화` 폴더는 남에게 보내지 않는다.",
+   "압축을 풀고 setup.bat 두 번 누르기"
   ],
   "checked": "2026-12-22",
   "attachments": [
