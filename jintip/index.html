@@ -2164,10 +2164,13 @@ main .wrap { padding-bottom: 88px; }
   }
 
   /* ---------- list ↔ one entry ---------- */
-  function syncHash() {
+  // push=true: 목록에서 글을 열 때 기록을 남겨, 브라우저의 뒤로 가기가 목록으로 돌아오게 한다
+  function syncHash(push) {
     try {
       var hh = state.openId || (state.cat !== "all" ? state.cat : "");
-      history.replaceState(null, "", hh ? "#" + hh : location.pathname + location.search);
+      var url = hh ? "#" + hh : location.pathname + location.search;
+      if (push) history.pushState({ dtm: 1 }, "", url);
+      else history.replaceState(state.openId ? history.state : null, "", url);
     } catch (e) {}
   }
   function toMainTop() {
@@ -2179,14 +2182,35 @@ main .wrap { padding-bottom: 88px; }
   }
   function openEntry(id) {
     if (!findEntry(id)) return;
-    if (!state.openId) state.listY = window.pageYOffset || 0;
+    var fromList = !state.openId;
+    if (fromList) state.listY = window.pageYOffset || 0;
     state.openId = id; state.confirmDel = null; state.room = null; state.logDel = null; state.roomEdit = false;
-    syncHash();
+    syncHash(fromList);
     render();
     toMainTop();
     var hd = listEl.querySelector(".article .symptom");
     if (hd) { try { hd.focus({ preventScroll: true }); } catch (e) {} }
   }
+  // [목록] 버튼·Esc: 목록에서 연 글이면 뒤로 가기와 똑같이 움직인다
+  function backToList() {
+    if (state.openId && history.state && history.state.dtm) history.back();
+    else showList();
+  }
+  window.addEventListener("popstate", function () {
+    if (state.editing || state.tableEdit || state.saving || state.reorder) {
+      try { history.pushState({ dtm: 1 }, "", state.openId ? "#" + state.openId : location.href); } catch (e) {}
+      toast("고치는 중이에요. 먼저 [저장]이나 [취소]를 눌러 주세요.");
+      return;
+    }
+    var h = (location.hash || "").replace("#", "");
+    if (h && findEntry(h)) {
+      state.openId = h; state.confirmDel = null; state.room = null; state.logDel = null; state.roomEdit = false;
+      render(); toMainTop();
+      return;
+    }
+    state.cat = CAT_LABEL[h] ? h : "all";
+    showList();
+  });
   function showList() {
     var was = state.openId;
     if (Object.keys(state.notes).length || Object.keys(state.upg).length) toast("저장하지 않고 고친 칸이 있어요. 그 글로 돌아가 [저장]을 눌러 주세요.");
@@ -2324,7 +2348,7 @@ main .wrap { padding-bottom: 88px; }
       return;
     }
     if (act === "open") { openEntry(id); return; }
-    if (act === "list") { showList(); return; }
+    if (act === "list") { backToList(); return; }
     if (act === "go") { if (id) openEntry(id); return; }
     if (act === "hide") { hideSel(); return; }
     if (act === "pick") {
@@ -2713,7 +2737,7 @@ main .wrap { padding-bottom: 88px; }
     var t = ev.target;
     if (t && t.closest && t.closest("input, textarea, select")) return;
     if (state.room) { state.room = null; state.logDel = null; state.roomEdit = false; render(); return; }
-    showList();
+    backToList();
   });
 
   // 매뉴얼 내용(데이터)은 따로 떨어진 data.json에서 불러온다 (claude.ai 아티팩트에서 저장했을 때처럼
