@@ -734,7 +734,7 @@ main .wrap { padding-bottom: 88px; }
   var GH_DATA_PATH = "jintip/data.json";
   var GH_WORKER_URL = "https://floral-recipe-81b0.botem.workers.dev/";
   var GH_TOKEN_KEY = "dtm-edit-pw";
-  // 보기 전용: 저장 서버가 kijun/data.json 에만 쓰므로 여기서는 편집을 켜지 않는다
+  // 저장 서버가 jintip 저장을 지원하고, 이 기기에 편집 비밀번호가 있을 때만 고칠 수 있다 (아래 checkEdit)
   var ASSETS = null;
   if (GH_MODE) {
     DL = { save: function (opts) {
@@ -792,12 +792,13 @@ main .wrap { padding-bottom: 88px; }
     return p;
   }
   function ghPublish(path, content) {
-    return ghRequest({ content: content });
+    // content 가 아니라 data 로 보낸다: 옛 저장 서버라면 거절되어 kijun 매뉴얼을 덮어쓰지 않는다
+    return ghRequest({ data: content });
   }
   function ghRequest(extra) {
     var pw = promptGhToken(false);
     if (!pw) return Promise.reject({ code: "gh_auth" });
-    var payload = { password: pw };
+    var payload = { password: pw, site: "jintip" };
     for (var k in extra) payload[k] = extra[k];
     return fetch(GH_WORKER_URL, {
       method: "POST",
@@ -2250,8 +2251,14 @@ main .wrap { padding-bottom: 88px; }
   var ghsetEl = document.getElementById("ghset");
   if (ghsetEl) {
     ghsetEl.hidden = true;
+    if (GH_MODE) fetch(GH_WORKER_URL).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || !j.sites || j.sites.indexOf("jintip") < 0) return;
+      ghsetEl.hidden = false;
+      if (ghPw()) { state.canWrite = true; render(); }
+    }).catch(function () {});
     ghsetEl.addEventListener("click", function () {
       var t = promptGhToken(true);
+      if (t && !state.canWrite) { state.canWrite = true; render(); }
       toast(t ? "비밀번호가 저장되었습니다." : "비밀번호 입력이 취소되었습니다.");
     });
   }
