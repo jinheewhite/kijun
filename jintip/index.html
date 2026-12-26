@@ -680,6 +680,7 @@ main .wrap { padding-bottom: 88px; }
     { key: "all", label: "전체" },
     { key: "claude", label: "클로드" },
     { key: "app", label: "프로그램" },
+    { key: "windows", label: "윈도우" },
     { key: "etc", label: "기타" }
   ];
   var CAT_LABEL = {}; CATS.forEach(function (c) { CAT_LABEL[c.key] = c.label; });
@@ -1802,7 +1803,7 @@ main .wrap { padding-bottom: 88px; }
           return caps;
         }).join('<span class="sep" aria-hidden="true"></span>') + "</div>";
     }
-    steps = steps ? '<div class="sec"><p class="label">해결 순서</p>' + steps + "</div>" : "";
+    steps = steps ? '<div class="sec"><p class="label">순서</p>' + steps + "</div>" : "";
     var memo = (e.memo && e.memo.length)
       ? '<div class="sec"><p class="label">메모</p><ul class="memo">' + e.memo.map(function (m) { return "<li>" + rich(m, ts) + "</li>"; }).join("") + "</ul></div>"
       : "";
@@ -2156,7 +2157,7 @@ main .wrap { padding-bottom: 88px; }
         body = '<div class="empty"><b>맞는 항목이 없습니다.</b><span>기기 이름이나 화면에 뜬 문구 그대로 다시 찾아보세요.' +
           (state.cat !== "all" ? " ‘전체’ 분류에서도 확인해 보세요." : "") + "</span></div>";
       } else {
-        body = '<div class="empty"><b>' + esc(CAT_LABEL[state.cat]) + " 항목이 아직 없습니다.</b><span>해결한 사례가 생기면 증상·준비물·해결 순서를 정리해 여기에 추가합니다.</span></div>";
+        body = '<div class="empty"><b>' + esc(CAT_LABEL[state.cat]) + " 항목이 아직 없습니다.</b><span>곧 추가합니다.</span></div>";
       }
     }
     return head + body;
