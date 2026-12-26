@@ -1,0 +1,151 @@
+[
+ {
+  "id": "claude-code-install",
+  "cat": "claude",
+  "status": "info",
+  "symptom": "Claude Code(클로드 코드) 설치 · 어느 폴더에서든 실행",
+  "device": "Windows 10/11 · PowerShell · WinGet · 유료 Claude 계정(Pro·Max 등) 필요",
+  "prep": [],
+  "steps": [
+   "- PowerShell 열기 [ 윈도우 + X]",
+   "- 설치1 : `winget install Anthropic.ClaudeCode` => Enter. 약관동의 -> Y.",
+   "- 설치2 : `[Environment]::SetEnvironmentVariable(\"Path\", [Environment]::GetEnvironmentVariable(\"Path\",\"User\") + \";$env:LOCALAPPDATA\\Microsoft\\WinGet\\Links\", \"User\")`",
+   "- 창닫기",
+   "확인하기",
+   "- PowerShell 창",
+   "- `claude --version` -> 버전 번호가 나오면 성공.",
+   "우클릭하면 항상 [터미널에서 열기]가 나오게 하기 (처음 한 번만 · 필요할 때만)",
+   "- 탐색기 주소창(폴더 경로 칸) 클릭 → `powershell` 입력 → Enter. 그 폴더에서 PowerShell 창이 열린다.",
+   "- `claude` 입력 → Enter",
+   "- Claude Code에게 `폴더 빈 곳을 우클릭하면 [추가 옵션 표시] 없이 항상 [터미널에서 열기]가 나오게 해줘` 라고 입력",
+   "- 명령 실행 허락을 물으면 내용을 보고 허락(Yes)한다. 화면이 잠깐 깜빡일 수 있다.",
+   "- 끝나면 폴더 빈 곳을 우클릭해 [터미널에서 열기]가 보이는지 확인. 안 보이면 노트북을 한 번 다시 시작한다."
+  ],
+  "memo": [
+   "탐색기에서 폴더 빈 곳 우클릭 → [터미널에서 열기] → `claude` 로 바로 실행할 수 있다.",
+   "안 될 때 — 우클릭해도 [터미널에서 열기]가 안 나옴: 가장 쉬운 방법은 탐색기 위쪽 주소창(폴더 경로 칸)을 클릭 → `powershell` 입력 → 엔터. 그 폴더에서 PowerShell 창이 열리면 `claude` 입력.",
+   "안 될 때 — 우클릭 메뉴 다른 방법: 윈도우 11은 우클릭 → [추가 옵션 표시] 안에 있을 수 있다. 윈도우 10은 Shift를 누른 채 우클릭 → [여기에 PowerShell 창 열기].",
+   "WinGet으로 설치하면 자동 업데이트가 안 된다. 가끔 Claude Code를 끈 상태에서 `winget upgrade Anthropic.ClaudeCode` 를 실행한다.",
+   "`irm https://claude.ai/install.ps1 | iex` 방법은 잘 안 될 때가 있어 WinGet 방법을 쓴다.",
+   "`winget` 을 찾을 수 없다고 나오면 Microsoft Store에서 ‘앱 설치 관리자(App Installer)’를 설치/업데이트한다.",
+   "삭제: `winget uninstall Anthropic.ClaudeCode`"
+  ],
+  "checked": "2026-11-12"
+ },
+ {
+  "id": "claude-statusline",
+  "cat": "claude",
+  "status": "info",
+  "symptom": "Claude Code 기본설정 : 상태줄 · 한글로 답변 · 같은 폴더에 저장",
+  "device": "Windows · Claude Code · 파이썬",
+  "prep": [],
+  "steps": [
+   "1. 아래 `claude_setup.zip` 받아 압축 풀기",
+   "2. `setup.bat` 더블클릭 → [추가 정보] → [실행]",
+   "3. ‘완료!’ 나오면 창 닫고 Claude Code 새로 열기",
+   "【설치하면】",
+   "- 상태줄 : 👤 아이디 / 📁 폴더 / 17% 사용됨. 11/28(토) 오전 2:40 갱신 / 이번주 12% 사용됨. 11/30(월) 오후 8:00 초기화",
+   "- 답변 : 항상 한글로",
+   "- 대화 : 연 폴더의 `_클로드대화\\` 에 자동 저장 (창을 닫아도 저장)",
+   "- 작업기록 : 연 폴더에 `<폴더명>_작업기록.md` 로 남김"
+  ],
+  "memo": [
+   "파이썬이 없으면 자동으로 설치됩니다. 안 되면 재부팅 후 다시 실행.",
+   "원래 설정은 지우지 않고 `.claude\\backups` 폴더에 보관. `_클로드대화` 폴더는 남에게 보내지 않는다.",
+   "압축을 풀고 setup.bat 두 번 누르기"
+  ],
+  "checked": "2026-12-22",
+  "links": [
+   {
+    "label": "claude_setup.zip 받기",
+    "url": "https://botem.com/jintip/files/claude_setup.zip",
+    "note": "압축을 풀고 setup.bat 더블클릭"
+   }
+  ]
+ },
+ {
+  "id": "sticker-memo",
+  "cat": "app",
+  "status": "info",
+  "symptom": "스티커 메모 프로그램 (바탕화면 메모) 받기 · 설치",
+  "device": "Windows 10/11 (64비트)",
+  "prep": [],
+  "steps": [
+   "1. 아래 `StickerMemo-Setup.exe` 받아 더블클릭",
+   "2. 파란 경고 창이 나오면 [추가 정보] → [실행]",
+   "3. 설치가 끝나면 작업표시줄에 노란 아이콘이 나온다 → 눌러서 [새 스티커]",
+   "【할 수 있는 것】",
+   "- 폴더별로 메모 나누기 · 접기/펼치기 · 위치 고정",
+   "- 그림 붙여넣기(Ctrl+V) · 메모를 그림으로 저장",
+   "- 🔓 누르면 고치지 못하게 잠금 (처음 비밀번호 `0000`, [⚙ 설정]에서 변경)",
+   "- 메모는 텍스트 파일(.txt)로 저장 · 저장할 폴더는 [⚙ 설정]에서 고르기"
+  ],
+  "memo": [
+   "다른 컴퓨터로 옮길 때 : 저장 폴더를 복사해 가서 [⚙ 설정] → [저장 위치 바꾸기…]로 그 폴더를 고른다.",
+   "🔒 잠금은 수정만 막는다. 내용까지 숨기려면 ⋯ → [내용까지 숨기기]. 이때 비밀번호를 잊으면 되살릴 수 없다."
+  ],
+  "links": [
+   {
+    "label": "StickerMemo-Setup.exe 받기 (1.2.0 · 약 71MB)",
+    "url": "https://botem.com/jintip/files/StickerMemo-Setup.exe",
+    "note": "더블클릭하면 설치"
+   }
+  ],
+  "keywords": [
+   "스티커",
+   "스티커 메모",
+   "메모",
+   "포스트잇",
+   "sticker",
+   "memo",
+   "바탕화면 메모",
+   "프로그램",
+   "설치"
+  ],
+  "checked": "2026-12-17"
+ },
+ {
+  "id": "remote-desktop-ab",
+  "cat": "app",
+  "status": "info",
+  "symptom": "A컴퓨터에서 B컴퓨터 원격조정",
+  "device": "크롬 · 개인 gmail",
+  "prep": [],
+  "steps": [
+   "【처음 한 번 — B컴퓨터】",
+   "1. 크롬에서 `remotedesktop.google.com/access` → gmail 로그인 → [원격 액세스 설정] 설치",
+   "2. 이름 `B컴퓨터` · PIN 6자리 → [시작]",
+   "3. 절전 모드 [안 함]",
+   "4. 모니터가 2대면: 아래 zip 받아 `install.bat` → 볼 모니터 고르기",
+   "【쓸 때 — A컴퓨터】",
+   "1. 크롬에서 `remotedesktop.google.com/access` → gmail 로그인",
+   "2. [B컴퓨터] → PIN",
+   "3. 끝나면 오른쪽 [<] → [연결 해제] → 로그아웃"
+  ],
+  "memo": [
+   "설치가 안 되면 아래 설치파일과 확장 프로그램을 받아 설치한다.",
+   "PIN 은 적어 두지 않는다."
+  ],
+  "checked": "2026-11-27",
+  "links": [
+   {
+    "label": "원격 데스크톱 설치파일 (.msi)",
+    "url": "https://dl.google.com/edgedl/chrome-remote-desktop/chromeremotedesktophost.msi"
+   },
+   {
+    "label": "원격 데스크톱 확장 프로그램",
+    "url": "https://chromewebstore.google.com/detail/inomeogfingihgjfjlpeplalcfajhgai"
+   },
+   {
+    "label": "crd_single_monitor.zip (원격 때 고른 모니터 1대만)",
+    "url": "https://botem.com/jintip/files/crd_single_monitor.zip"
+   }
+  ],
+  "keywords": [
+   "노트북",
+   "듀얼 모니터",
+   "모니터 2대",
+   "원격 데스크톱"
+  ]
+ }
+]
