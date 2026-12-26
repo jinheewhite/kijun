@@ -3,12 +3,13 @@
   "id": "claude-code-install",
   "cat": "claude",
   "status": "info",
-  "symptom": "클로드 코드(Claude Code) 설치하기",
+  "symptom": "클로드 코드(Claude Code) 설치하기 · 어느 폴더에서나 실행",
   "device": "Windows 10/11 · 유료 Claude 계정",
   "prep": [],
   "steps": [
    "`윈도우 + X` → [터미널] 열기",
-   "`winget install Anthropic.ClaudeCode` 붙여 넣고 Enter",
+   "설치 : 붙여 넣고 Enter → `winget install Anthropic.ClaudeCode`",
+   "어느 폴더에서나 실행되게 하기 : 붙여 넣고 Enter → `[Environment]::SetEnvironmentVariable(\"Path\", [Environment]::GetEnvironmentVariable(\"Path\",\"User\") + \";$env:LOCALAPPDATA\\Microsoft\\WinGet\\Links\", \"User\")`",
    "창을 닫고 새로 열기",
    "`claude` 입력 → Enter → 로그인하면 끝"
   ],
