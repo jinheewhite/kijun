@@ -179,6 +179,65 @@
   }
  },
  {
+  "id": "claude-remote",
+  "cat": "claude",
+  "status": "info",
+  "symptom": "컴퓨터에서 하던 클로드를 핸드폰에서 이어서 하기 (리모트컨트롤 · 큐알코드)",
+  "device": "Claude Code · 핸드폰 Claude 앱 · 유료 계정",
+  "prep": [
+   "핸드폰에 Claude 앱 설치",
+   "컴퓨터와 같은 계정으로 로그인"
+  ],
+  "steps": [
+   "【컴퓨터에서 켜기】",
+   "- 하던 클로드 창에 `/remote-control` 입력 → Enter (짧게 `/rc`)",
+   "- 처음 한 번은 [Enable Remote Control] 을 고른다.",
+   "【방법 1 — 큐알코드로 열기】",
+   "- 컴퓨터에서 `/remote-control` 을 한 번 더 입력하면 큐알코드가 나온다.",
+   "- 핸드폰 카메라로 찍는다 → Claude 앱에서 하던 대화가 열린다.",
+   "【방법 2 — Claude 앱의 코드(Code)에서 열기】",
+   "- 핸드폰에서 Claude 앱을 연다.",
+   "- 메뉴에서 [코드(Code)] 를 누른다.",
+   "- 목록에서 하던 대화를 누른다 → 이어서 시킨다."
+  ],
+  "memo": [
+   "컴퓨터는 켜 두고 클로드 창도 닫지 않는다. 일은 컴퓨터가 하고, 양쪽 화면에 똑같이 나온다.",
+   "목록에서 찾기 쉽게 이름 붙이기 : `/remote-control 수업자료`",
+   "핸드폰이 없으면 다른 컴퓨터에서 `claude.ai/code` 로 들어가도 된다.",
+   "끊을 때 : `/remote-control` 을 입력하고 연결 끊기를 고른다.",
+   "큐알코드와 주소는 남에게 보여주지 않는다."
+  ],
+  "links": [
+   {
+    "label": "Claude 앱 받기 (안드로이드)",
+    "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+    "note": ""
+   },
+   {
+    "label": "Claude 앱 받기 (아이폰)",
+    "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+    "note": ""
+   }
+  ],
+  "keywords": [
+   "큐알코드",
+   "QR",
+   "qr코드",
+   "핸드폰",
+   "휴대폰",
+   "스마트폰",
+   "이어서",
+   "원격",
+   "remote control",
+   "rc",
+   "리모트컨트롤",
+   "리모컨",
+   "코드",
+   "앱"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
   "id": "claude-rules",
   "cat": "claude",
   "status": "info",
