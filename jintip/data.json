@@ -257,6 +257,220 @@
   "checked": "2026-12-26"
  },
  {
+  "id": "app-noteall",
+  "cat": "app",
+  "status": "info",
+  "symptom": "전자칠판 판서앱 (PDF·파워포인트·한글·엑셀 위에 필기) 받기",
+  "device": "Windows · 전자칠판",
+  "prep": [],
+  "steps": [
+   "아래 `noteall-Setup.exe` 받아 더블클릭",
+   "파란 경고 창이 나오면 [추가 정보] → [실행]",
+   "자료를 열고 펜으로 필기 (자동 저장)"
+  ],
+  "memo": [
+   "설치 후 자동으로 업데이트된다."
+  ],
+  "links": [
+   {
+    "label": "noteall-Setup.exe 받기 (약 80MB)",
+    "url": "https://github.com/jinheewhite/noteall/releases/latest/download/noteall-Setup.exe",
+    "note": "항상 최신 버전"
+   }
+  ],
+  "keywords": [
+   "전자칠판",
+   "판서",
+   "필기",
+   "판서노트",
+   "noteall",
+   "PPT",
+   "한글"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "app-note",
+  "cat": "app",
+  "status": "info",
+  "symptom": "판서노트 (PDF 위에 필기 · 설치 없이)",
+  "device": "전자칠판 · 컴퓨터 · 휴대폰",
+  "prep": [],
+  "steps": [
+   "인터넷이 되면 [바로 열기]",
+   "인터넷이 없으면 아래 zip 을 받아 압축을 풀고 `panseo_note.html` 더블클릭",
+   "PDF 를 열고 펜으로 필기 (날짜별 자동 저장)"
+  ],
+  "memo": [
+   "휴대폰에 앱처럼 설치 : [바로 열기] → 브라우저 메뉴 → [홈 화면에 추가]"
+  ],
+  "links": [
+   {
+    "label": "바로 열기",
+    "url": "https://jinheewhite.github.io/note/",
+    "note": ""
+   },
+   {
+    "label": "panseo_note.zip 받기",
+    "url": "https://botem.com/jintip/files/panseo_note.zip",
+    "note": "압축을 풀고 `panseo_note.html` 더블클릭"
+   }
+  ],
+  "keywords": [
+   "전자칠판",
+   "판서",
+   "필기",
+   "PDF",
+   "note"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "app-timer",
+  "cat": "app",
+  "status": "info",
+  "symptom": "계산기 · 타이머 · 알람",
+  "device": "휴대폰 · 컴퓨터",
+  "prep": [],
+  "steps": [
+   "[바로 열기] 를 누르면 바로 쓸 수 있다.",
+   "계산기 · 타이머 · 알람 · 나침반 · 날씨가 한 화면에 있다."
+  ],
+  "memo": [
+   "휴대폰에 앱처럼 설치 : [바로 열기] → 브라우저 메뉴 → [홈 화면에 추가]",
+   "날씨 · 환율은 인터넷이 있어야 나온다."
+  ],
+  "links": [
+   {
+    "label": "바로 열기",
+    "url": "https://jinheewhite.github.io/timer/",
+    "note": ""
+   },
+   {
+    "label": "timer_alarm.zip 받기 (알림음 만들기 포함)",
+    "url": "https://botem.com/jintip/files/timer_alarm.zip",
+    "note": "압축을 풀고 `timer` 폴더의 `index.html` 더블클릭"
+   }
+  ],
+  "keywords": [
+   "계산기",
+   "타이머",
+   "알람",
+   "시계",
+   "날씨",
+   "나침반",
+   "timer"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "app-alarm-sound",
+  "cat": "app",
+  "status": "info",
+  "symptom": "알림음 만들기 (말 · 녹음 · 멜로디)",
+  "device": "휴대폰 · 컴퓨터",
+  "prep": [],
+  "steps": [
+   "[바로 열기] → 말로 · 내 목소리 · 소리 중에서 고르기",
+   "[들어보기] → [저장]",
+   "저장한 소리는 위 계산기·타이머·알람 앱의 알람 소리로 쓸 수 있다."
+  ],
+  "memo": [
+   "휴대폰에 앱처럼 설치 : [바로 열기] → 브라우저 메뉴 → [홈 화면에 추가]"
+  ],
+  "links": [
+   {
+    "label": "바로 열기",
+    "url": "https://jinheewhite.github.io/alam/",
+    "note": ""
+   },
+   {
+    "label": "timer_alarm.zip 받기 (타이머 포함)",
+    "url": "https://botem.com/jintip/files/timer_alarm.zip",
+    "note": "압축을 풀고 `alam` 폴더의 `index.html` 더블클릭"
+   }
+  ],
+  "keywords": [
+   "알림음",
+   "알람",
+   "벨소리",
+   "녹음",
+   "멜로디",
+   "alam"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "app-alba",
+  "cat": "app",
+  "status": "info",
+  "symptom": "알바기록 (근무시간 · 급여 계산 달력)",
+  "device": "휴대폰 · 컴퓨터",
+  "prep": [],
+  "steps": [
+   "[바로 열기] → 근무지 · 시급 넣기",
+   "날짜를 누르면 근무시간이 들어가고 이번 달 합계가 나온다."
+  ],
+  "memo": [
+   "휴대폰에 앱처럼 설치 : [바로 열기] → 브라우저 메뉴 → [홈 화면에 추가]",
+   "기록은 내 기기에만 저장된다. 가끔 [백업 파일 내보내기]"
+  ],
+  "links": [
+   {
+    "label": "바로 열기",
+    "url": "https://jinheewhite.github.io/alba/",
+    "note": ""
+   },
+   {
+    "label": "alba.zip 받기",
+    "url": "https://botem.com/jintip/files/alba.zip",
+    "note": "압축을 풀고 `index.html` 더블클릭"
+   }
+  ],
+  "keywords": [
+   "알바",
+   "급여",
+   "시급",
+   "근무시간",
+   "달력",
+   "alba"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "app-study",
+  "cat": "app",
+  "status": "info",
+  "symptom": "창밖 여행 (공부 시간만큼 지도 여행하는 타이머)",
+  "device": "휴대폰 · 컴퓨터 · 인터넷 필요",
+  "prep": [],
+  "steps": [
+   "[바로 열기] → 이름 넣고 [시작하기]",
+   "갈 곳과 시간을 고르고 출발",
+   "휴대폰은 내려놓고 공부하기"
+  ],
+  "memo": [
+   "휴대폰에 앱처럼 설치 : [바로 열기] → 브라우저 메뉴 → [홈 화면에 추가]",
+   "지도를 써서 파일로 받아서는 안 열린다. 주소로만 쓴다."
+  ],
+  "links": [
+   {
+    "label": "바로 열기",
+    "url": "https://jinheewhite.github.io/study/",
+    "note": ""
+   }
+  ],
+  "keywords": [
+   "공부",
+   "집중",
+   "타이머",
+   "여행",
+   "지도",
+   "study"
+  ],
+  "checked": "2026-12-26"
+ },
+ {
   "id": "sticker-memo",
   "cat": "app",
   "status": "info",
