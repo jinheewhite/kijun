@@ -201,11 +201,14 @@
    "【3】 창을 닫으면",
    "- 핸드폰 · 태블릿에서 닫기 : 괜찮다. 컴퓨터의 클로드는 계속 일한다.",
    "- 컴퓨터에서 닫기 : 연결이 끊긴다. 닫지 말고 [―] 최소화한다.",
-   "- 닫았다면 컴퓨터의 같은 폴더에서 `claude --continue` → `/remote-control` (대화는 남아 있다)"
+   "- 닫았다면 컴퓨터의 같은 폴더에서 `claude --continue` → `/remote-control` (대화는 남아 있다)",
+   "【4】 한 번만 설정해 두면 편한 것 (컴퓨터에서 `/config` 입력)",
+   "- 자동 연결 : [Enable Remote Control for all sessions] → `on`",
+   "- 일이 끝났을 때 등 핸드폰 알림 : [Push when Claude decides] 켜기",
+   "- 허락 · 대답이 필요할 때 핸드폰 알림 : [Push when actions required] 켜기"
   ],
   "memo": [
    "컴퓨터는 켜 두고 절전 모드는 끈다.",
-   "자동 연결 : `/config` → [Enable Remote Control for all sessions] 를 `on` (한 번만)",
    "큐알코드로 연결 : `/remote-control` 을 한 번 더 입력. 큐알코드는 남에게 보여주지 않는다.",
    "밖에서 다시 열기 : 원격 데스크톱으로 컴퓨터에 들어가 입력한다.",
    "핸드폰에서 새 대화 시작 : 컴퓨터에서 `claude remote-control` 을 켜 둔다."
@@ -241,7 +244,10 @@
    "태블릿",
    "탭",
    "갤럭시탭",
-   "아이패드"
+   "아이패드",
+   "알림",
+   "config",
+   "설정"
   ],
   "checked": "2026-12-26"
  },
