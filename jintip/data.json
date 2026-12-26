@@ -3,18 +3,34 @@
   "id": "claude-code-install",
   "cat": "claude",
   "status": "info",
-  "symptom": "클로드 코드(Claude Code) 설치하기 · 어느 폴더에서나 실행",
+  "symptom": "클로드 코드(Claude Code) 설치 · 로그인",
   "device": "Windows 10/11 · 유료 Claude 계정",
   "prep": [],
   "steps": [
-   "`윈도우 + X` → [터미널] 열기",
-   "설치 : 붙여 넣고 Enter → `winget install Anthropic.ClaudeCode`",
-   "어느 폴더에서나 실행되게 하기 : 붙여 넣고 Enter → `[Environment]::SetEnvironmentVariable(\"Path\", [Environment]::GetEnvironmentVariable(\"Path\",\"User\") + \";$env:LOCALAPPDATA\\Microsoft\\WinGet\\Links\", \"User\")`",
-   "창을 닫고 새로 열기",
-   "`claude` 입력 → Enter → 로그인하면 끝"
+   "【1】 클로드 설치 → 어느 폴더에서든 실행",
+   "- `윈도우 + X` → [터미널] 열기",
+   "- 붙여 넣고 Enter → `winget install Anthropic.ClaudeCode`",
+   "- 어느 폴더에서든 실행되게 붙여 넣고 Enter → `[Environment]::SetEnvironmentVariable(\"Path\", [Environment]::GetEnvironmentVariable(\"Path\",\"User\") + \";$env:LOCALAPPDATA\\Microsoft\\WinGet\\Links\", \"User\")`",
+   "- 창을 닫는다.",
+   "【2】 로그인 — 크롬에서 먼저",
+   "- 크롬에서 `claude.ai` 로그인",
+   "- 터미널을 새로 열고 `claude` 입력 → Enter",
+   "- 로그인 방법은 Claude 구독 계정(맨 위)을 고른다.",
+   "- 크롬이 열리면 [승인] 만 누르면 끝"
   ],
-  "memo": [],
-  "checked": "2026-12-26"
+  "memo": [
+   "크롬이 안 열리면 터미널에서 `c` 를 누르고, 크롬 주소창에 붙여 넣는다.",
+   "코드가 나오면 복사해서 터미널에 붙여 넣는다."
+  ],
+  "checked": "2026-12-26",
+  "keywords": [
+   "설치",
+   "로그인",
+   "승인",
+   "크롬",
+   "winget",
+   "터미널"
+  ]
  },
  {
   "id": "claude-start",
